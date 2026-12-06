@@ -54,7 +54,7 @@
     "vue-i18n": "^11.4.14",
     "ws": "^8.23.0",
     "@vue/server-renderer": "^3.5.42",
-    "cross-spawn": "^7.1.0",
+    "cross-spawn": "^7.1.1",
     "glob": "^14.0.2",
     "path-to-regexp": "^6.3.0",
     "rollup": "^4.59.0",
