@@ -74,6 +74,7 @@
     "@nuxt/vite-builder": "^4.6.3",
     "@nuxt/schema": "^4.6.4",
     "terser": "^5.51.3",
-    "css-what": "^8.1.0"
+    "css-what": "^8.1.0",
+    "semver": "^7.8.6"
   }
 }
